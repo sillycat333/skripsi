@@ -1,0 +1,116 @@
+\documentclass{skripsi}
+
+\newcommand{\JudulSkripsi}{PROTOTIPE SISTEM DETEKSI DAN PENYORTIRAN
+  CACAT PADA KONTAINER KIMIA UNTUK AREA INDUSTRI-TERISOLASI BERBASIS
+DEEP LEARNING (DL) DAN LENGAN ROBOT}
+\newcommand{\NamaPenulis}{ALRIDHO}
+\newcommand{\NIM}{H021211006}
+
+% Flowchart boxes
+\usetikzlibrary{shapes.geometric, arrows, positioning, calc}
+
+% Flowchart
+\tikzstyle{startstop} = [rectangle, rounded corners=10pt, minimum
+  width=3cm, minimum height=1cm,text centered, draw=black,
+, line width=1pt]
+\tikzstyle{process} = [rectangle, minimum
+  width=3cm, minimum height=1cm,text centered, draw=black,
+, line width=1pt]
+\tikzstyle{decision} = [diamond, minimum
+  width=3cm, minimum height=1cm,text centered, draw=black,
+, line width=1pt]
+\tikzstyle{input} = [trapezium, trapezium left angle=70, trapezium
+  right angle=110,
+  minimum width=3cm, minimum height=1cm, text centered, draw=black,
+line width=1pt]
+
+% Pipeline
+\tikzstyle{data} = [
+  cylinder,
+  shape border rotate=0,
+  aspect=0.25,
+  minimum height=2cm,
+  minimum width=1cm,
+  text centered,
+  draw=black,
+  fill=cyan!50,
+  line width=1pt
+]
+\tikzstyle{pipeline-box} = [
+  rectangle,
+  rounded corners=5pt,
+  minimum width=2cm,
+  minimum height=1cm,
+  text centered,
+  draw=black,
+  line width=1pt
+]
+
+\tikzstyle{arrow} = [rounded corners=5pt, thick,->,>=stealth]
+
+\begin{document}
+\input{halaman/sampul.tex}
+\input{halaman/halaman_judul.tex}
+\input{halaman/halaman_pengajuan.tex}
+\input{halaman/halaman_pengesahan.tex}
+\input{halaman/halaman_keaslian.tex}
+\input{halaman/ucapan_terimakasih.tex}
+\input{halaman/abstrak.tex}
+
+\newpage
+\chapter*{DAFTAR ISI}
+\noindent\hfill\textbf{Halaman}
+\addcontentsline{toc}{chapter}{DAFTAR ISI}
+\tableofcontents
+
+\newpage
+\chapter*{DAFTAR TABEL}
+\noindent\hfill\textbf{Halaman}
+\addcontentsline{toc}{chapter}{DAFTAR TABEL}
+\listoftables
+
+\newpage
+\chapter*{DAFTAR GAMBAR}
+\noindent\hfill\textbf{Halaman}
+\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
+\listoffigures
+
+\newpage
+\chapter*{DAFTAR LAMPIRAN}
+\noindent\hfill\textbf{Halaman}
+\addcontentsline{toc}{chapter}{DAFTAR LAMPIRAN}
+\begin{spacing}{1}
+  \begin{itemize}
+      \setlength{\itemsep}{1pt}
+      \renewcommand\labelitemi{}
+    \item \makebox[12cm][l]{\textbf{Lampiran 1.} Peralatan penelitian \dotfill}
+      \pageref{Lampiran 1}
+    \item \makebox[12cm][l]{\textbf{Lampiran 2.} Hasil Perhitungan
+      MSE untuk Beberapa Sampel \dotfill}
+      \pageref{Lampiran 2}
+    \item \makebox[12cm][l]{\textbf{Lampiran 3.} Program untuk latih
+      model YOLO \dotfill}
+      \pageref{Lampiran 3}
+    \item \makebox[12cm][l]{\textbf{Lampiran 4.} Program untuk latih
+      model autoencoder \dotfill}
+      \pageref{Lampiran 4}
+    \item \makebox[12cm][l]{\textbf{Lampiran 5.} Program kombinasi YOLO
+      dan autoencoder \dotfill}
+      \pageref{Lampiran 5}
+    \item \makebox[12cm][l]{\textbf{Lampiran 6.} Program lengan robot \dotfill}
+      \pageref{Lampiran 6}
+    \item \makebox[12cm][l]{\textbf{Lampiran 7.} Dokumentasi pergerakan
+      lengan robot \dotfill}
+      \pageref{Lampiran 7}
+
+  \end{itemize}
+\end{spacing}
+
+\input{bab/bab_1.tex}
+\input{bab/bab_2.tex}
+\input{bab/bab_3.tex}
+\input{bab/bab_4.tex}
+
+\input{halaman/dapus.tex}
+\input{halaman/lampiran.tex}
+\end{document}
