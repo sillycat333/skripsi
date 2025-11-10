@@ -1,4 +1,4 @@
-## Template Skripsi LaTex Universitas Hasanuddin
+## Skripsi LaTex Universitas Hasanuddin
 
 Skripsi sebagai syarat sarjana, Departemen Fisika (Lab Instrumentasi), Fakultas MIPA, Universitas Hasanuddin.
 
